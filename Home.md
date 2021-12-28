@@ -1,4 +1,4 @@
-## **Introduction**
+# **Introduction**
 Alien Invasion was the first program I wrote after starting to learn Python.
 The spec of the game is outlined below:
 * The player controls a ship that appears at the bottom center of the screen.
