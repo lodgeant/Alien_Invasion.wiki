@@ -1,4 +1,4 @@
-### # **Introduction**
+### **Introduction**
 Alien Invasion was the first program I wrote after starting to learn Python.
 The spec of the game is outlined below:
 * The player controls a ship that appears at the bottom center of the screen.
@@ -10,5 +10,5 @@ The spec of the game is outlined below:
 * If any alien hits the player's ship or reaches the bottom of the screen, the player loses a ship.
 * If a player loses 3 ships, the game ends
 
-### # **Screenshot**
+### **Screenshot**
 ![image](https://user-images.githubusercontent.com/71594095/147598838-5e94e3a7-0d41-4633-9ea7-a768017fb94c.png)
