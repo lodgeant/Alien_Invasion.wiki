@@ -12,4 +12,4 @@ Alien Invasion was the first program I wrote after starting to learn Python. The
 * If a player loses 3 ships, the game ends.
 
 ### Screenshot
-![image](https://user-images.githubusercontent.com/71594095/147598838-5e94e3a7-0d41-4633-9ea7-a768017fb94c.png)
+TBA
